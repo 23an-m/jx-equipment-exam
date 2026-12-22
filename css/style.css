@@ -123,6 +123,7 @@ h1, h2, h3, h4, h5 { line-height: 1.35; }
 .nav-foot { padding: 8px; margin-top: 6px; border-top: 1px dashed #e2e8f0; }
 .nav-foot .legend { font-size: 11.5px; color: #94a3b8; line-height: 1.7; }
 .exam-main { flex: 1; overflow-y: auto; padding: 20px 26px 44px; }
+.m1-sliders { display: grid; grid-template-columns: repeat(2, minmax(220px, 1fr)); gap: 6px 22px; max-width: 680px; margin: 10px 0; }
 .task-card {
   background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 22px 26px;
   box-shadow: 0 4px 14px rgba(15,23,42,.05); max-width: 1060px; margin: 0 auto;
@@ -291,4 +292,5 @@ details[open] summary { margin-bottom: 6px; }
   .nav-foot { display: none; }
   .exam-main { padding: 12px; }
   .task-card { padding: 16px; }
+  .m1-sliders { grid-template-columns: 1fr; gap: 6px; }
 }

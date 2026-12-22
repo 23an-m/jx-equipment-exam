@@ -19,7 +19,7 @@
           '<button class="btn sm ghost" data-act="reset">恢复初始参数</button>' +
         '</div>' +
         '<div class="sim-wrap"><canvas data-c="cv"></canvas></div>' +
-        '<div class="sim-bar" data-c="sliders" style="display:grid;grid-template-columns:repeat(2,minmax(220px,1fr));gap:6px 22px;max-width:680px"></div>' +
+        '<div class="m1-sliders" data-c="sliders"></div>' +
         '<div class="q-block"><h4>请根据仿真观察作答 <span class="q-sub">（每小题 5 分）</span></h4>' +
           '<div class="q-label">1. 在初始参数（a=30，b=70，c=60，d=80）下，该铰链四杆机构属于：</div>' +
           u.radioList('m1q1', ['曲柄摇杆机构', '双曲柄机构', '双摇杆机构']) +
