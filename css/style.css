@@ -282,7 +282,9 @@ details[open] summary { margin-bottom: 6px; }
   .timer { font-size: 16px; min-width: 66px; padding: 3px 8px; }
   .exam-body { flex-direction: column; }
   .exam-nav { width: auto; display: flex; gap: 8px; overflow-x: auto; overflow-y: hidden; border-right: 0; border-bottom: 1px solid #e2e8f0; padding: 8px; flex-shrink: 0; }
-  .nav-sec { margin-bottom: 0; flex-shrink: 0; }
+  .nav-sec { display: flex; gap: 6px; margin-bottom: 0; flex-shrink: 0; }
+  .exam-nav { scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .exam-nav::-webkit-scrollbar { display: none; }
   .nav-sec-title { display: none; }
   .nav-item { width: auto; margin-bottom: 0; }
   .nav-item .nm { max-width: 90px; }
